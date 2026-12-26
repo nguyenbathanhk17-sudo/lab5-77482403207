@@ -57,3 +57,5 @@ Smoke test khong bao gio thu: backpressure (vi resp_ready luon bang 1) va gui ye
 - Tren dang song:
 - Gia thuyet:
 - Xac nhan:
+
+Do phu: backpressure 293, yeu cau phai cho 5392, b[15]=1 159, co so 0 3, 0xFFFF x 0xFFFF 1
